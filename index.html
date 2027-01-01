@@ -19,6 +19,67 @@
 @media(max-width:400px){.wrap{width:calc(100% - 28px)}.metrics{grid-template-columns:1fr}.metric{border-right:0;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px;padding:12px 16px}.metric span{margin:0}.pub{grid-template-columns:1fr;gap:5px}.hero-lede{font-size:1rem}.card{padding:20px}.callout{padding:23px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{body{background:white;color:#000;font-size:10pt}.bar,.actions,.skip,.metrics,footer,.hero-note,.callout .btn{display:none}.wrap{width:100%}.hero{padding:0 0 15pt;display:block}.hero h1{font-size:34pt}.profile-card{margin-top:12pt;border:0;padding:0}.profile-card .initials,.profile-links{display:none}section{padding:15pt 0}.question{background:white;color:#000;border:1px solid #aaa;padding:12pt}.question p,.question .label{color:#222}.card{break-inside:avoid}.pub{break-inside:avoid}.callout{background:white;color:black;padding:0}.callout p{color:#333}a{color:black;text-decoration:none}details{display:none}}
 </style>
+<style id="portfolio-ui-2">
+:root{--bg:#f7f7f0;--surface:#fffefa;--ink:#142d2a;--muted:#4b625d;--teal:#246f61;--teal-dark:#183e35;--line:#d7e1d8;--gold:#b07b3b;--sand:#e5eee2;--radius:20px}
+body{font-size:16px;background:radial-gradient(ellipse at 95% 0%,#e9f0e8 0%,transparent 33rem),var(--bg)}
+.wrap{width:min(1180px,calc(100% - 64px))}
+.bar{background:rgba(247,247,240,.94);backdrop-filter:blur(16px)}
+.bar-inner{min-height:74px}.monogram{border-radius:11px;background:#173f35;color:#e3f3e7;border:0;width:40px;height:40px;font-size:1rem}
+nav a{padding:10px 0;border-bottom:2px solid transparent}nav a.active{color:var(--teal-dark);border-bottom-color:var(--teal)}
+nav .nav-cv{padding:.5rem .9rem;border-radius:99px;background:#d9eee1;border:1px solid #a6c5b4}
+.hero{position:relative;padding:65px 48px 49px;gap:45px;margin:30px 0 0;isolation:isolate;border-radius:27px;background:#14362f;color:#f5f6ed;overflow:hidden;box-shadow:0 24px 45px -30px #14362f}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 80% 23%,#2e7462 0,transparent 50%),radial-gradient(ellipse at 0% 100%,#1c554b 0,transparent 52%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.17;background-image:radial-gradient(circle,#c7ead5 1px,transparent 1px);background-size:24px 24px;mask-image:linear-gradient(90deg,transparent 15%,#000 100%);pointer-events:none}
+.hero h1{font-size:clamp(3.6rem,7vw,6.1rem);letter-spacing:-.055em;color:#f7f7ef;line-height:.99;margin:20px 0 24px}
+.hero .label{color:#a7e9c7}.hero .label::before{background:#e9b67a}
+.hero .role{color:#b7eacd;font-size:1.08rem;line-height:1.5}
+.hero .hero-lede{color:#d9e7dc;font-size:1.1rem;line-height:1.7}
+.hero .btn{color:#f3f5ec;border-color:#94bca8;background:rgba(255,255,255,.06);border-radius:8px}
+.hero .btn.primary{background:#b7edcf;border-color:#b7edcf;color:#173e35}
+.hero .btn:hover{background:#f1f7ea;color:#102f2a}
+.hero .hero-note{color:#d0e4d8;font-size:.82rem}
+.profile-card{border:1px solid #bdd1c0;background:#f8fbf3;color:var(--ink);padding:22px;border-radius:20px;box-shadow:0 12px 25px #0002}
+.profile-card h2{font-family:system-ui,sans-serif;letter-spacing:-.04em;font-size:1.28rem;font-weight:750;color:#153a31}
+.profile-card dt{font-size:.7rem;color:#2b695b}.profile-card dd{font-size:.91rem}
+.profile-links{border-top:1px solid #d6e1d7;padding-top:15px;gap:12px}
+.research-constellation{margin-bottom:21px}.research-constellation svg{display:block;width:100%;max-height:185px;border-radius:12px;aspect-ratio:360/185}
+.constellation-caption{display:block;text-align:center;font-size:.66rem;color:#567166;margin-top:6px;letter-spacing:.02em}
+.metrics{position:relative;margin:15px 0 0;border:1px solid #c7dacf;border-radius:16px;overflow:hidden;background:#e8f2e9;box-shadow:0 12px 26px -24px #174b3e}
+.metric{padding:20px 26px;display:flex;gap:15px;align-items:center}.metric strong{font-size:2rem}.metric span{max-width:160px;font-size:.85rem;margin:0;line-height:1.4}
+section{padding:76px 0}.section-head h2{font-size:clamp(2.25rem,4vw,3.5rem);letter-spacing:-.055em}.section-head p:not(.label){font-size:1rem}.label{letter-spacing:.14em}
+.question{border-radius:22px;background:linear-gradient(115deg,#173a32,#27664f);padding:38px 42px;box-shadow:0 10px 30px -24px #153e34}
+.question h3{max-width:37ch;line-height:1.33}.question .label{color:#b9ead2}
+.grid{gap:20px}.card{position:relative;border-radius:18px;box-shadow:0 8px 20px -18px #183e3555;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-3px);border-color:#a9c6b4;box-shadow:0 15px 26px -20px #173e35a3}
+.card h3{font-size:1.18rem;letter-spacing:-.022em}.card .sub{display:inline-block;margin-bottom:12px;background:#e9f3e8;border-radius:5px;padding:4px 8px;color:#28624f}
+.tag{background:#ecf1e9;border-color:#d8e4d6}.section-head .label{margin-bottom:3px}
+.publication-controls{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,.65fr) auto;align-items:end;gap:14px;padding:20px;border:1px solid var(--line);border-radius:16px;background:#eaf2e9;margin:0 0 12px}
+.publication-controls[hidden],.publication-count[hidden],.empty-publications[hidden],.pub[hidden]{display:none!important}
+.publication-controls label{display:block;font-size:.76rem;color:#315649;font-weight:750;margin-bottom:7px}
+.search-box{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid #b9cebe;border-radius:9px;padding:0 12px;min-height:46px}
+.search-box svg{width:21px;height:21px;color:#4a7663;flex-shrink:0}
+.search-box input{border:0;outline:0;background:transparent;min-width:0;width:100%;padding:12px 0;font:inherit;font-size:.92rem;color:var(--ink)}
+.search-box:focus-within{outline:3px solid #8ebca3;outline-offset:2px}
+.publication-controls select,.reset-filter{width:100%;min-height:46px;border:1px solid #b9cebe;border-radius:9px;background:var(--surface);padding:10px 12px;font:inherit;font-size:.89rem;color:var(--ink)}
+.reset-filter{font-weight:700;color:var(--teal-dark);cursor:pointer;padding:10px 17px}.reset-filter:hover{background:#d7eadb}
+.publication-count{font-size:.84rem;color:var(--muted);font-weight:650;margin:0 0 19px 4px}
+.publications{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.pub,.pub:last-child{position:relative;display:flex;flex-direction:column;gap:10px;padding:24px;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:0 5px 20px -19px #173e35;transition:border-color .2s ease,transform .2s ease}
+.pub:hover{border-color:#a1bdaa;transform:translateY(-2px)}
+.pub-kicker{display:flex;padding-right:55px;font-size:.69rem;text-transform:uppercase;font-weight:750;letter-spacing:.07em;color:#34745d}
+.pub-year{position:absolute;top:20px;right:24px;background:#e9f1e8;font:700 .77rem/1.3 system-ui,sans-serif;padding:5px 10px;border-radius:99px;color:#36634e}
+.pub h3{font-size:1.08rem;margin-bottom:10px;line-height:1.42}.pub .venue{font-size:.88rem}.pub .authors{font-size:.83rem}.pub .summary{font-size:.9rem}
+.pub .doi{display:inline-block;border-bottom:1px solid #a9c8b5;padding:4px 0;font-size:.8rem;color:#226b54}
+.empty-publications{border-radius:14px;padding:24px;background:#e9f1e7;text-align:center;color:#3e6556}.empty-publications p{margin-top:6px}
+details{border-radius:11px;padding:17px 20px}summary{color:#24654e}
+.timeline{border-color:#b9d0c0;padding-left:28px}.entry::before{background:#40866b;border-color:#e8f0e8}
+.callout{border-radius:24px;background:linear-gradient(110deg,#153c32,#28674f);padding:38px;box-shadow:0 18px 35px -25px #173e35}
+footer{background:#102f28}.back-top{display:inline-flex;color:#d9f2df;gap:8px;font-size:.85rem;margin-top:24px}
+@media(max-width:850px){.wrap{width:calc(100% - 36px)}.hero{padding:37px 25px 27px;gap:25px;margin-top:19px;border-radius:20px}.hero h1{font-size:clamp(2.9rem,10vw,4.6rem);margin:14px 0 17px}.hero .role{font-size:1rem}.hero .hero-lede{font-size:1rem}.profile-card{padding:19px;border-radius:16px}.research-constellation svg{max-height:150px}.hero .actions{margin-top:22px}.metric{padding:15px 14px;display:block}.metric strong{font-size:1.6rem}.metric span{margin-top:5px}.section-head h2{font-size:clamp(2rem,6vw,3rem)}section{padding:48px 0}.question{padding:28px}.publications{grid-template-columns:1fr}.publication-controls{grid-template-columns:1fr 1fr;padding:15px;gap:12px}.filter-search{grid-column:1/-1}.year-control{grid-column:2}.reset-filter{grid-column:1/-1}.pub{padding:20px}.pub-year{top:18px;right:20px}.callout{padding:27px}.card:hover,.pub:hover{transform:none}}
+@media(max-width:450px){.wrap{width:calc(100% - 24px)}.hero{padding:28px 18px 20px;gap:24px}.hero h1{font-size:2.85rem}.hero .btn{font-size:.82rem;padding:.68rem .9rem}.hero .actions{gap:8px}.profile-card{padding:15px}.research-constellation svg{max-height:140px}.metric{padding:11px 15px;display:flex;gap:13px}.metric span{margin:0;max-width:none}.metrics{grid-template-columns:1fr}.metric{border-right:0;border-bottom:1px solid #c6d8cc}.metric:last-child{border:0}.card{padding:20px}.question{padding:24px}.publication-controls{padding:13px}.publication-controls select{font-size:.83rem;padding:9px}.bar nav{overflow-x:auto;scrollbar-width:thin}.bar-inner{padding:9px 0;gap:6px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{.hero,.question,.callout{color:#000;background:white!important;box-shadow:none}.hero h1,.hero .role,.hero .label,.hero .hero-lede,.question h3,.question p,.callout p{color:#000!important}.hero{padding:0;display:block}.hero::before,.hero::after,.research-constellation,.publication-controls,.publication-count,.metrics,.back-top{display:none!important}.pub,.card{box-shadow:none}.publications{display:block}.pub{margin-bottom:8px}.pub[hidden]{display:flex!important}.pub-year{position:static}.pub-kicker{padding:0}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -38,7 +99,16 @@
 <p class="note hero-note">Open to doctoral research opportunities and interdisciplinary academic collaboration.</p>
 </div>
 <aside class="profile-card" aria-label="Academic profile">
-<div class="initials" aria-hidden="true">MP</div><h2>Academic profile</h2>
+<div class="research-constellation" aria-hidden="true">
+<svg viewBox="0 0 360 185" role="presentation" xmlns="http://www.w3.org/2000/svg">
+<defs><radialGradient id="aurora"><stop stop-color="#77e3b7" stop-opacity=".25"/><stop offset="1" stop-color="#77e3b7" stop-opacity="0"/></radialGradient></defs>
+<rect width="360" height="185" rx="14" fill="#142f2c"/><circle cx="180" cy="90" r="90" fill="url(#aurora)"/>
+<g fill="none" stroke="#7fbcaa" stroke-opacity=".38"><circle cx="180" cy="90" r="61" stroke-dasharray="3 6"/><circle cx="180" cy="90" r="39"/><path d="M180 90L67 42M180 90L288 40M180 90L75 144M180 90L286 145M67 42L75 144M288 40L286 145M67 42L288 40M75 144L286 145"/></g>
+<g fill="#183e37" stroke="#a7e6ca" stroke-width="1.2"><circle cx="67" cy="42" r="15"/><circle cx="288" cy="40" r="15"/><circle cx="75" cy="144" r="15"/><circle cx="286" cy="145" r="15"/></g>
+<circle cx="180" cy="90" r="29" fill="#a6ebc8"/><text x="180" y="96" font-family="Georgia,serif" font-size="21" fill="#153b31" text-anchor="middle">MP</text>
+<g fill="#dbf3e3" font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" text-anchor="middle"><text x="67" y="19">PEOPLE</text><text x="288" y="17">AI</text><text x="75" y="171">EVIDENCE</text><text x="286" y="172">ORGANISATIONS</text></g>
+<g fill="#e8b876"><circle cx="67" cy="42" r="4"/><circle cx="288" cy="40" r="4"/><circle cx="75" cy="144" r="4"/><circle cx="286" cy="145" r="4"/></g>
+</svg><span class="constellation-caption">A conceptual research constellation</span></div><h2>Academic profile</h2>
 <dl><dt>Education</dt><dd>MPA · Human Resource Development<br>University of Tehran</dd><dt>Professional role</dt><dd>Commercial HR Business Partner<br>Hamrahe Aval (MCI)</dd><dt>Research focus</dt><dd>Responsible AI, human–AI teaming and organisational behaviour</dd><dt>Research identifier</dt><dd><a href="https://orcid.org/0009-0002-5611-8238">ORCID 0009-0002-5611-8238</a></dd></dl>
 <div class="profile-links"><a href="https://www.linkedin.com/in/mohammad-pedrami-pm76/">LinkedIn ↗</a><a href="https://tehran.academia.edu/MPedrami">Academia ↗</a><a href="https://github.com/mohammadpedrami">GitHub ↗</a></div>
 </aside>
@@ -57,14 +127,20 @@
 
 <section id="publications">
 <div class="section-head"><div><p class="label">02 / Publications</p><h2>International journal articles.</h2></div><p>Six international publications with direct DOI links to publisher records. The links do not distribute article PDFs.</p></div>
-<div class="publications">
-<article class="pub"><span class="pub-year">2026</span><div><h3><a href="https://doi.org/10.1108/PR-07-2025-0735">Understanding the determinants of behavioral nudge success in employee productivity: a comprehensive meta-synthesis</a></h3><p class="venue"><em>Personnel Review</em> · Online first</p><p class="authors">Pedrami, M.</p><p class="summary">Synthesises evidence on the conditions shaping behavioural-nudge effectiveness for employee productivity.</p><a class="doi" href="https://doi.org/10.1108/PR-07-2025-0735">DOI: 10.1108/PR-07-2025-0735 ↗</a></div></article>
-<article class="pub"><span class="pub-year">2026</span><div><h3><a href="https://doi.org/10.1108/JWAM-10-2024-0158">Factors influencing artificial intelligence adoption in human resource management: a meta-synthesis and systematic review of multidimensional considerations</a></h3><p class="venue"><em>Journal of Work-Applied Management</em> · 18(1), 47–64</p><p class="authors">Pedrami, M., &amp; Vaezi, S. K.</p><p class="summary">Examines multidimensional factors affecting AI adoption in HRM.</p><a class="doi" href="https://doi.org/10.1108/JWAM-10-2024-0158">DOI: 10.1108/JWAM-10-2024-0158 ↗</a></div></article>
-<article class="pub"><span class="pub-year">2026</span><div><h3><a href="https://doi.org/10.1080/23311975.2026.2776689">Metaverse adoption and effectiveness across the Human Resource Management lifecycle: a meta-synthesis</a></h3><p class="venue"><em>Cogent Business &amp; Management</em> · 13(1), 2776689</p><p class="authors">Pedrami, M.</p><p class="summary">Investigates adoption and effectiveness of immersive technologies across the HRM lifecycle.</p><a class="doi" href="https://doi.org/10.1080/23311975.2026.2776689">DOI: 10.1080/23311975.2026.2776689 ↗</a></div></article>
-<article class="pub"><span class="pub-year">2026</span><div><h3><a href="https://doi.org/10.1186/s40594-026-00669-0">Barriers potentially linked to implementation failure and unsustainability of educational robotics in STEM: a multilevel meta-synthesis and an exploratory fuzzy cognitive map</a></h3><p class="venue"><em>International Journal of STEM Education</em></p><p class="authors">Pedrami, M., &amp; Saffari, Y.</p><p class="summary">Integrates multilevel evidence on implementation barriers with exploratory fuzzy cognitive mapping.</p><a class="doi" href="https://doi.org/10.1186/s40594-026-00669-0">DOI: 10.1186/s40594-026-00669-0 ↗</a></div></article>
-<article class="pub"><span class="pub-year">2025</span><div><h3><a href="https://doi.org/10.1080/10447318.2025.2604191">Determinants of effective human-AI teaming in work contexts: a meta-synthesis</a></h3><p class="venue"><em>International Journal of Human–Computer Interaction</em></p><p class="authors">Pedrami, M., &amp; Gholipour, A.</p><p class="summary">Synthesises determinants of effective collaboration between people and AI in work settings.</p><a class="doi" href="https://doi.org/10.1080/10447318.2025.2604191">DOI: 10.1080/10447318.2025.2604191 ↗</a></div></article>
-<article class="pub"><span class="pub-year">2025</span><div><h3><a href="https://doi.org/10.1007/s44217-025-00921-9">A meta-synthesis informing an integrated framework for nudges in student academic performance</a></h3><p class="venue"><em>Discover Education</em> · 4, 503</p><p class="authors">Pedrami, M.</p><p class="summary">Develops an integrative evidence framework for nudges in academic performance.</p><a class="doi" href="https://doi.org/10.1007/s44217-025-00921-9">DOI: 10.1007/s44217-025-00921-9 ↗</a></div></article>
-</div>
+<form id="publication-controls" class="publication-controls" aria-label="Find a publication" hidden>
+<div class="filter-search"><label for="publication-search">Search publications</label><div class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input id="publication-search" type="search" placeholder="Title, journal, author or DOI…" autocomplete="off"></div></div>
+<div class="filter-select"><label for="publication-topic">Research topic</label><select id="publication-topic"><option value="all">All topics</option><option value="ai">AI &amp; HRM</option><option value="behavior">Behaviour &amp; nudges</option><option value="education">Education &amp; technology</option></select></div>
+<div class="filter-select year-control"><label for="publication-year">Year</label><select id="publication-year"><option value="all">All years</option><option value="2026">2026</option><option value="2025">2025</option></select></div>
+<button type="reset" class="reset-filter">Clear</button>
+</form><p id="publication-count" class="publication-count" role="status" aria-live="polite" hidden>Showing all 6 articles</p>
+<div class="publications" id="publication-list">
+<article class="pub" data-topic="behavior"><div class="pub-kicker"><span>Behavioural science</span></div><span class="pub-year">2026</span><div><h3><a href="https://doi.org/10.1108/PR-07-2025-0735">Understanding the determinants of behavioral nudge success in employee productivity: a comprehensive meta-synthesis</a></h3><p class="venue"><em>Personnel Review</em> · Online first</p><p class="authors">Pedrami, M.</p><p class="summary">Synthesises evidence on the conditions shaping behavioural-nudge effectiveness for employee productivity.</p><a class="doi" href="https://doi.org/10.1108/PR-07-2025-0735">DOI: 10.1108/PR-07-2025-0735 ↗</a></div></article>
+<article class="pub" data-topic="ai"><div class="pub-kicker"><span>AI &amp; HRM</span></div><span class="pub-year">2026</span><div><h3><a href="https://doi.org/10.1108/JWAM-10-2024-0158">Factors influencing artificial intelligence adoption in human resource management: a meta-synthesis and systematic review of multidimensional considerations</a></h3><p class="venue"><em>Journal of Work-Applied Management</em> · 18(1), 47–64</p><p class="authors">Pedrami, M., &amp; Vaezi, S. K.</p><p class="summary">Examines multidimensional factors affecting AI adoption in HRM.</p><a class="doi" href="https://doi.org/10.1108/JWAM-10-2024-0158">DOI: 10.1108/JWAM-10-2024-0158 ↗</a></div></article>
+<article class="pub" data-topic="ai"><div class="pub-kicker"><span>Digital transformation</span></div><span class="pub-year">2026</span><div><h3><a href="https://doi.org/10.1080/23311975.2026.2776689">Metaverse adoption and effectiveness across the Human Resource Management lifecycle: a meta-synthesis</a></h3><p class="venue"><em>Cogent Business &amp; Management</em> · 13(1), 2776689</p><p class="authors">Pedrami, M.</p><p class="summary">Investigates adoption and effectiveness of immersive technologies across the HRM lifecycle.</p><a class="doi" href="https://doi.org/10.1080/23311975.2026.2776689">DOI: 10.1080/23311975.2026.2776689 ↗</a></div></article>
+<article class="pub" data-topic="education"><div class="pub-kicker"><span>Educational technology</span></div><span class="pub-year">2026</span><div><h3><a href="https://doi.org/10.1186/s40594-026-00669-0">Barriers potentially linked to implementation failure and unsustainability of educational robotics in STEM: a multilevel meta-synthesis and an exploratory fuzzy cognitive map</a></h3><p class="venue"><em>International Journal of STEM Education</em></p><p class="authors">Pedrami, M., &amp; Saffari, Y.</p><p class="summary">Integrates multilevel evidence on implementation barriers with exploratory fuzzy cognitive mapping.</p><a class="doi" href="https://doi.org/10.1186/s40594-026-00669-0">DOI: 10.1186/s40594-026-00669-0 ↗</a></div></article>
+<article class="pub" data-topic="ai"><div class="pub-kicker"><span>Human–AI collaboration</span></div><span class="pub-year">2025</span><div><h3><a href="https://doi.org/10.1080/10447318.2025.2604191">Determinants of effective human-AI teaming in work contexts: a meta-synthesis</a></h3><p class="venue"><em>International Journal of Human–Computer Interaction</em></p><p class="authors">Pedrami, M., &amp; Gholipour, A.</p><p class="summary">Synthesises determinants of effective collaboration between people and AI in work settings.</p><a class="doi" href="https://doi.org/10.1080/10447318.2025.2604191">DOI: 10.1080/10447318.2025.2604191 ↗</a></div></article>
+<article class="pub" data-topic="behavior education"><div class="pub-kicker"><span>Behaviour &amp; education</span></div><span class="pub-year">2025</span><div><h3><a href="https://doi.org/10.1007/s44217-025-00921-9">A meta-synthesis informing an integrated framework for nudges in student academic performance</a></h3><p class="venue"><em>Discover Education</em> · 4, 503</p><p class="authors">Pedrami, M.</p><p class="summary">Develops an integrative evidence framework for nudges in academic performance.</p><a class="doi" href="https://doi.org/10.1007/s44217-025-00921-9">DOI: 10.1007/s44217-025-00921-9 ↗</a></div></article>
+</div><div class="empty-publications" id="empty-publications" hidden><strong>No matching articles.</strong><p>Try another term or clear the filters.</p></div>
 <details><summary>Additional Persian-language scholarship and full publication record</summary><p class="note">My wider research also includes Persian-language scholarship on AI ethics in HRM, behavioural nudges and student wellbeing. The full bibliographic record is available on <a href="https://orcid.org/0009-0002-5611-8238">ORCID</a>.</p></details>
 </section>
 
@@ -103,6 +179,51 @@
 </section>
 </div>
 </main>
-<footer><div class="wrap"><div class="footer-inner"><div><h2>Mohammad Pedrami</h2><p>HR Business Partner · Independent researcher</p><p>MPA, University of Tehran</p></div><div class="footer-links" aria-label="Research and contact profiles"><a href="https://orcid.org/0009-0002-5611-8238">ORCID</a><a href="https://www.linkedin.com/in/mohammad-pedrami-pm76/">LinkedIn</a><a href="https://tehran.academia.edu/MPedrami">Academia.edu</a><a href="https://github.com/mohammadpedrami">GitHub</a><a href="mailto:mohammad.pedrami@gmail.com">Email</a></div></div><p class="footer-bottom">Updated January 2027 · All views are personal. No confidential personnel data or publisher-restricted article PDFs are hosted here.</p></div></footer>
+<footer><div class="wrap"><div class="footer-inner"><div><h2>Mohammad Pedrami</h2><p>HR Business Partner · Independent researcher</p><p>MPA, University of Tehran</p></div><div class="footer-links" aria-label="Research and contact profiles"><a href="https://orcid.org/0009-0002-5611-8238">ORCID</a><a href="https://www.linkedin.com/in/mohammad-pedrami-pm76/">LinkedIn</a><a href="https://tehran.academia.edu/MPedrami">Academia.edu</a><a href="https://github.com/mohammadpedrami">GitHub</a><a href="mailto:mohammad.pedrami@gmail.com">Email</a></div></div><a class="back-top" href="#profile">Back to top ↑</a><p class="footer-bottom">Updated January 2027 · All views are personal. No confidential personnel data or publisher-restricted article PDFs are hosted here.</p></div></footer>
+<script>
+(() => {
+  const form = document.getElementById('publication-controls');
+  const search = document.getElementById('publication-search');
+  const topic = document.getElementById('publication-topic');
+  const year = document.getElementById('publication-year');
+  const count = document.getElementById('publication-count');
+  const empty = document.getElementById('empty-publications');
+  const cards = Array.from(document.querySelectorAll('.pub'));
+  const clean = value => value.normalize('NFKD').toLowerCase().replace(/[–—-]/g,' ').replace(/\s+/g,' ').trim();
+  const filter = () => {
+    const terms = clean(search.value).split(' ').filter(Boolean);
+    let shown = 0;
+    cards.forEach(card => {
+      const matches = terms.every(t => clean(card.textContent).includes(t)) &&
+        (topic.value === 'all' || card.dataset.topic.split(' ').includes(topic.value)) &&
+        (year.value === 'all' || card.querySelector('.pub-year').textContent.trim() === year.value);
+      card.hidden = !matches;
+      if (matches) shown++;
+    });
+    count.textContent = shown === cards.length ? 'Showing all ' + cards.length + ' articles' : 'Showing ' + shown + ' of ' + cards.length + ' articles';
+    empty.hidden = shown !== 0;
+  };
+  if (form && cards.length) {
+    form.hidden = false; count.hidden = false;
+    form.addEventListener('submit', event => event.preventDefault());
+    form.addEventListener('input', filter);
+    form.addEventListener('change', filter);
+    form.addEventListener('reset', () => requestAnimationFrame(filter));
+    filter();
+  }
+  const nav = Array.from(document.querySelectorAll('nav a[href^="#"]'));
+  const sections = nav.map(link => document.getElementById(link.hash.slice(1))).filter(Boolean);
+  if ('IntersectionObserver' in window) {
+    const highlight = () => {
+      let current = sections[0];
+      for (const section of sections) { if (section.getBoundingClientRect().top <= 150) current = section; }
+      nav.forEach(link => { const active = current && link.hash === '#' + current.id; link.classList.toggle('active', !!active); if (active) link.setAttribute('aria-current','location'); else link.removeAttribute('aria-current'); });
+    };
+    let scheduled = false;
+    window.addEventListener('scroll', () => { if(!scheduled){scheduled=true;requestAnimationFrame(()=>{highlight();scheduled=false;});}}, {passive:true});
+    highlight();
+  }
+})();
+</script>
 </body>
 </html>
